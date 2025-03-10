@@ -6,4 +6,5 @@
 
 ### at this stage, I could not build skia
 * downloaded `cmake-4.0.0-rc3-windows-x86_64.msi` from `https://cmake.org/download/`
+* installed cmake with `add cmake to the path env variable`
 
