@@ -10,7 +10,7 @@
 ### at this stage, I could not build skia
 * downloaded `cmake-4.0.0-rc3-windows-x86_64.msi` from `https://cmake.org/download/`
 * installed cmake with `add cmake to the path env variable`
-* but env variable was not added >> found the reason. Github Desktop should be relaunched for cmd
+* but env variable was not added >> found the reason. Github Desktop should be relaunched for cmd to recognize the update of env variable
 * `cmake.exe --version` returned `cmake version 4.0.0-rc3` as expected 
 * then tried the build but 
 
@@ -27,3 +27,9 @@ E:\jamad_files\aseprite\build>
 ### ninja installation
 * downloaded `ninja-win.zip` from `https://github.com/ninja-build/ninja/releases`
 
+### build try again
+* the command 
+
+```
+cmake -G Ninja -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DSKIA_DIR=E:\jamad_files\aseprite\skia -DSKIA_LIBRARY=E:\jamad_files\aseprite\skia\libskia.a ..
+```
