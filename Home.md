@@ -34,3 +34,11 @@ E:\jamad_files\aseprite\build>
 E:\jamad_files\aseprite\build>cmake -G Ninja -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DSKIA_DIR=E:\jamad_files\aseprite\skia -DSKIA_LIBRARY=E:\jamad_files\aseprite\skia\libskia.a ..
 ```
 
+* but 
+```
+E:\jamad_files\aseprite\build>cmake --build .
+ninja: error: 'E:/jamad_files/aseprite/skia/libskia.a', needed by 'bin/allevents.exe', missing and no known rule to make it
+
+E:\jamad_files\aseprite\build>
+
+```
