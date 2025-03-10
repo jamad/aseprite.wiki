@@ -3,5 +3,7 @@
 * (Github Desktop) view > opened cmd
 * (cmd) `git clone --depth=1 https://github.com/aseprite/skia.git`
 * (cmd) `cd skia`
-* 
+
+### at this stage, I could not build skia
+* downloaded `cmake-4.0.0-rc3-windows-x86_64.msi` from `https://cmake.org/download/`
 
