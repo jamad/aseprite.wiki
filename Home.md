@@ -31,5 +31,6 @@ E:\jamad_files\aseprite\build>
 * the command 
 
 ```
-cmake -G Ninja -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DSKIA_DIR=E:\jamad_files\aseprite\skia -DSKIA_LIBRARY=E:\jamad_files\aseprite\skia\libskia.a ..
+E:\jamad_files\aseprite\build>cmake -G Ninja -DCMAKE_POLICY_VERSION_MINIMUM=3.5 -DSKIA_DIR=E:\jamad_files\aseprite\skia -DSKIA_LIBRARY=E:\jamad_files\aseprite\skia\libskia.a ..
 ```
+
