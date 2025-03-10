@@ -23,3 +23,7 @@ CMake Error: CMAKE_CXX_COMPILER not set, after EnableLanguage
 
 E:\jamad_files\aseprite\build>
 ```
+
+### ninja installation
+* downloaded `ninja-win.zip` from `https://github.com/ninja-build/ninja/releases`
+
