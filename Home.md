@@ -1,3 +1,6 @@
+# status
+* build has not succeeded yet
+
 # Note on what I did
 * (Github Desktop) cloned the repository
 * (Github Desktop) view > opened cmd
