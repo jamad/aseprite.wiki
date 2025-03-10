@@ -9,4 +9,14 @@
 * installed cmake with `add cmake to the path env variable`
 * but env variable was not added 
 * `"C:\Program Files\CMake\bin\cmake.exe" --version` returned `cmake version 4.0.0-rc3` as expected 
+* then tried the build but 
 
+```
+E:\jamad_files\aseprite\build>"C:\Program Files\CMake\bin\cmake.exe" -G Ninja -DSKIA_DIR=E:\jamad_files\aseprite\skia -DSKIA_LIBRARY=E:\jamad_files\aseprite\skia\libskia.a ..
+CMake Error: CMake was unable to find a build program corresponding to "Ninja".  CMAKE_MAKE_PROGRAM is not set.  You probably need to select a different build tool.
+CMake Error: CMAKE_C_COMPILER not set, after EnableLanguage
+CMake Error: CMAKE_CXX_COMPILER not set, after EnableLanguage
+-- Configuring incomplete, errors occurred!
+
+E:\jamad_files\aseprite\build>
+```
